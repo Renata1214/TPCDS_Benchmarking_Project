@@ -98,6 +98,13 @@ For one initial development run instead:
 
 ## 4. Read the results
 
+Published results are in [`deliverables/`](deliverables/):
+[`benchmark_summary.csv`](deliverables/benchmark_summary.csv),
+[`benchmark_summary.json`](deliverables/benchmark_summary.json) and
+[`figures/`](deliverables/figures/). Detailed measured-run evidence is bundled
+in `TPCDI_Implementation.zip` under `TPCDI_Project/evidence/`.
+The `results/` paths below are created locally when running the project:
+
 - `results/benchmarks/<run-id>/manifest.json`: all repetitions and their labels.
 - One JSON and log per run: code hashes, input counts, phase times, internal
   checks, raw external audit findings, visibility snapshots and process RSS.
