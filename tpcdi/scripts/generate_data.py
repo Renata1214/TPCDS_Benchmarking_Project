@@ -30,7 +30,7 @@ def main():
     output.parent.mkdir(parents=True, exist_ok=True)
     gib = 1024 ** 3
     if shutil.disk_usage(output.parent).free < 20 * gib:
-        parser.error("pilot requires at least 20 GiB free before starting")
+        parser.error("data generation requires at least 20 GiB free before starting")
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     evidence = root / "results" / ("generation_sf%d_%s" % (args.sf, stamp))
     evidence.parent.mkdir(exist_ok=True)
@@ -39,7 +39,7 @@ def main():
     record = {"command": command, "cwd": str(tools), "output": str(output),
               "started_utc": stamp, "sf": args.sf,
               "free_bytes_before": shutil.disk_usage(output.parent).free,
-              "purpose": "Data generation pilot; not a warehouse benchmark"}
+              "purpose": "Source data generation; separate from timed warehouse loading"}
     start = time.monotonic()
     reason = None
     with evidence.with_suffix(".log").open("w") as log:
@@ -55,7 +55,7 @@ def main():
                 if free < 12 * gib:
                     reason = "Stopped: free disk below 12 GiB"
                 elif elapsed > args.timeout_minutes * 60:
-                    reason = "Stopped: pilot time limit"
+                    reason = "Stopped: data generation time limit"
                 if reason:
                     os.killpg(process.pid, signal.SIGTERM)
                     try:
