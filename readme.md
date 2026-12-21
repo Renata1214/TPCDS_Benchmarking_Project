@@ -1,3 +1,5 @@
+Part II (TPC-DI): see [implementation, benchmark figures and reproduction instructions](tpcdi/README.md).
+
 # Reproducing the TPC-DS experiments
 
 ## One-command reproduction
