@@ -147,8 +147,7 @@ helper returned a Keychain error. Host reproduction is the tested path.
 - [Submission ZIP](deliverables/TPCDI_Implementation.zip)
 - [Final status and validation scope](PROJECT_STATUS.md)
 
-The written PDF report is kept locally and excluded from Git and the
-implementation ZIP. Benchmark figures, code and measured evidence are included.
+Benchmark figures, code and measured evidence are included.
 
 ## Source and licenses
 
