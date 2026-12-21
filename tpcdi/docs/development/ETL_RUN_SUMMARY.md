@@ -26,10 +26,3 @@ This is a development verification, not an official TPC-DI result.
 | FactWatches | 724,068 |
 | Prospect | 15,018 |
 
-The final database is 86.26 MiB.
-Sources, runtime downloads, development databases and evidence are Git-ignored.
-Retain the evidence deliberately when assembling the submission.
-
-Still required: official Appendix A/B/C SQL and expected-results comparison,
-team review, scale selection, repeated performance runs, final report and ZIP.
-Current timings include development checks and are not official throughput figures.
